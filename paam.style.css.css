@@ -1,0 +1,27 @@
+body{
+  background: rgba(6, 253, 216, 0.199);
+
+}   
+
+video{
+   width: 660px;
+   border: 2px rgb(2, 22, 8) solid;
+   border-radius: 10px;
+}
+
+.one{
+border-radius: 20px;
+  text-align: center;
+  margin-top: -500;
+ margin-left: 200px;
+padding: 20px 50px;
+
+}
+
+.two{
+border-radius: 20px;
+  text-align: center;
+  margin-top: -500;
+ margin-left: 400px;
+padding: 20px 50px;
+}
